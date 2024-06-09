@@ -10,6 +10,7 @@ In the “Recently Identified Strips page” , The interface fetches history of 
 
 This extra feature of “Add Daily usage tablets” enables users to add tablets that they use regularly , along with usage and frequency which they can see in the “View daily usage tablets” page of the interface.
 ![image](https://github.com/soni-pasupuleti/MEDICINE-STRIP-IDENTIFICATION/assets/131327903/1a16ece4-909c-4b97-a2aa-7f58422c7cb3)
+
 Here is a result in the “identify tablet strip” page, where an uploaded/scanned image’s match is not found in our database. 
 ![image](https://github.com/soni-pasupuleti/MEDICINE-STRIP-IDENTIFICATION/assets/131327903/d54b7f68-355f-4ac0-aebc-b0f54e5c95e9)
 
